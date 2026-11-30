@@ -1,0 +1,32 @@
+
+        /* Estilos personalizados para transiciones de fondo y scrollbar */
+        .hero-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 1.8s ease-in-out;
+            z-index: 0;
+        }
+        .hero-slide.active {
+            opacity: 1;
+            z-index: 1;
+        }
+        .glass-panel {
+            background: rgba(17, 15, 70, 0.656);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(106, 3, 3, 0.225);
+        }
+        .glass-card-light {
+            background: rgba(255, 235, 235, 0.697);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        /* Ocultar barra de desplazamiento horizontal manteniendo funcionalidad */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
